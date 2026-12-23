@@ -26,5 +26,5 @@ window.CAU_HINH = {
   dia_chi: "Số nhà 176, tổ 6, Quang Vinh, Thái Nguyên",
   dien_thoai: "0326330866",
   nhan_don_url: "https://script.google.com/macros/s/AKfycbw6XRWST7RAXe7ObccXwPej3fNWuo2RycstkdHxyBn_iIdhjSmEehQNt1wJcV6HJxkl/exec",     // link Google Apps Script (xem nhan-don.gs); điền là trang chạy thật
-  pixel_id: ""          // Facebook Pixel của shop
+  pixel_id: "1948406912989985"          // Facebook Pixel của shop
 };
