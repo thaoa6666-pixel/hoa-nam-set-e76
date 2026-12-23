@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>HOA NẤM FASHION – Set áo nhung kim tuyến + chân váy E76</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <header class="dau">
+    <div class="logo">HOA NẤM<i>Fashion</i></div>
+    <div class="uudai"><h3>SET MẶC CẢ BỘ</h3><div class="dem" hidden></div><p class="thaythe">Hàng thiết kế của shop</p></div>
+  </header>
+  <div class="truot">
+    <img src="anh/1.jpg" alt="Áo đỏ, chân váy đen">
+    <img src="anh/2.jpg" alt="Áo đen, chân váy nâu">
+    <img src="anh/3.jpg" alt="Áo đen, chân váy đỏ">
+    <img src="anh/4.jpg" alt="Áo đen, chân váy đỏ, túi đen">
+  </div>
+  <p class="nho">← Vuốt để xem thêm →</p>
+  <h1 data-ten></h1>
+  <div class="hop giahop">
+    <p><strong id="gia"></strong> <span class="nhan">CẢ SET</span></p>
+    <p id="giale"></p>
+  </div>
+  <ul class="camket"></ul>
+  <a class="nut mua" href="#dat">MUA NGAY</a>
+
+  <h2>Chi Tiết Sản Phẩm</h2>
+  <div class="hop">
+    <p>✅ <b>Áo:</b> nhung dệt kim tuyến</p>
+    <p>✅ <b>Chân váy:</b> nhung cao cấp</p>
+    <p>✅ <b>Thiết kế:</b> độc quyền của shop</p>
+    <p>✅ <b>Kích thước:</b> <span id="size"></span></p>
+    <p>✅ <b>Màu:</b> <span id="mau"></span></p>
+  </div>
+
+  <h2>Bảng Size</h2>
+  <table id="bangsize"><tr><th>Size</th><th>Cân nặng</th><th>Ngực</th><th>Eo</th><th>Mông</th></tr></table>
+
+  <h2>Mẫu Mã Sản Phẩm</h2>
+  <div class="luoi">
+    <figure><img src="anh/1.jpg" alt="" loading="lazy"><figcaption>Áo đỏ · váy đen</figcaption></figure>
+    <figure><img src="anh/2.jpg" alt="" loading="lazy"><figcaption>Áo đen · váy nâu</figcaption></figure>
+    <figure><img src="anh/3.jpg" alt="" loading="lazy"><figcaption>Áo đen · váy đỏ</figcaption></figure>
+    <figure><img src="anh/4.jpg" alt="" loading="lazy"><figcaption>Áo đen · váy đỏ</figcaption></figure>
+  </div>
+
+  <section id="khoi-cs"><h2>Chính Sách Bán Hàng</h2><div class="cs"></div></section>
+  <section id="khoi-dg"><h2>Đánh Giá Của Khách Hàng</h2><div class="luoi khach"></div><div class="dg"></div></section>
+
+  <section id="dat">
+    <header class="dau">
+      <div class="logo">HOA NẤM<i>Fashion</i></div>
+      <div class="uudai"><h3>ĐẶT HÀNG</h3><div class="dem" hidden></div></div>
+    </header>
+    <form>
+      <input name="ten" placeholder="Tên" autocomplete="name" required>
+      <input name="sdt" type="tel" placeholder="Số điện thoại" autocomplete="tel" pattern="0[0-9]{9}" title="10 số, bắt đầu bằng 0" required>
+      <input name="diachi" placeholder="Địa chỉ" autocomplete="street-address" required>
+      <input name="ghichu" placeholder="Ghi chú (mua nhiều hơn thì ghi ở đây)">
+      <fieldset id="goi"></fieldset>
+      <fieldset data-mon="ao"><legend>Áo</legend><select name="mau_ao"></select><select name="size_ao"></select></fieldset>
+      <fieldset data-mon="ao2"><legend>Áo thứ 2</legend><select name="mau_ao2"></select><select name="size_ao2"></select></fieldset>
+      <fieldset data-mon="vay"><legend>Chân váy</legend><select name="mau_vay"></select><select name="size_vay"></select></fieldset>
+      <fieldset data-mon="vay2"><legend>Chân váy thứ 2</legend><select name="mau_vay2"></select><select name="size_vay2"></select></fieldset>
+      <p id="tong"></p>
+      <button class="nut">ĐẶT HÀNG</button>
+      <p id="bao" role="status"></p>
+    </form>
+  </section>
+  <footer><b>HOA NẤM FASHION</b><span id="lienhe"></span></footer>
+</main>
+<a id="noi" class="nut mua" href="#dat">MUA NGAY</a>
+<script src="cau-hinh.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
