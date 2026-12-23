@@ -39,7 +39,7 @@ if (C.dien_thoai) {
 const form = $('form');
 Object.entries(goi).forEach(([k, [ten, gia]], i) => {
   const l = them($('#goi'), 'label'), r = them(l, 'input');
-  r.type = 'radio'; r.name = 'goi'; r.value = k; r.checked = !i;
+  r.type = 'radio'; r.name = 'goi'; r.value = k; r.checked = r.defaultChecked = !i;
   l.append(`${ten}: ${tien(gia)}${k.endsWith('2') ? ' (miễn ship)' : ''}`);
 });
 for (const mon of ['ao', 'ao2', 'vay', 'vay2']) {
