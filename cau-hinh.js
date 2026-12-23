@@ -25,6 +25,6 @@ window.CAU_HINH = {
   danh_gia: ["anh/tn4.jpg", "anh/tn5.jpg", "anh/tn1.jpg", "anh/tn6.jpg", "anh/tn2.jpg", "anh/tn3.jpg"],
   dia_chi: "Số nhà 176, tổ 6, Quang Vinh, Thái Nguyên",
   dien_thoai: "0326330866",
-  nhan_don_url: "",     // link Google Apps Script (xem nhan-don.gs); điền là trang chạy thật
+  nhan_don_url: "https://script.google.com/macros/s/AKfycbw6XRWST7RAXe7ObccXwPej3fNWuo2RycstkdHxyBn_iIdhjSmEehQNt1wJcV6HJxkl/exec",     // link Google Apps Script (xem nhan-don.gs); điền là trang chạy thật
   pixel_id: ""          // Facebook Pixel của shop
 };
