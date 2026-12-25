@@ -75,7 +75,7 @@ dem(); setInterval(dem, 1000);
 
 if (C.pixel_id) {
   !function(f,b,e,v){if(f.fbq)return;const n=f.fbq=function(){n.callMethod?n.callMethod(...arguments):n.queue.push(arguments)};f._fbq=n;n.push=n;n.loaded=true;n.version='2.0';n.queue=[];const t=b.createElement(e);t.async=true;t.src=v;b.head.append(t)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
-  fbq('init', C.pixel_id); fbq('track', 'PageView');
+  fbq('init', C.pixel_id); fbq('track', 'PageView'); fbq('track', 'ViewContent', { content_name: 'Set E76' });
 }
 
 form.onsubmit = async e => {
@@ -92,7 +92,7 @@ form.onsubmit = async e => {
     d.set('san_pham', `E76 - ${goi[form.goi.value][0]}`); d.set('tong', tong);
     // no-cors: Apps Script không cho đọc phản hồi, chỉ bắt được lỗi mạng
     await fetch(C.nhan_don_url, { method: 'POST', mode: 'no-cors', body: d });
-    if (C.pixel_id) fbq('track', 'Lead');
+    if (C.pixel_id) { fbq('track', 'Lead'); fbq('track', 'Purchase', { value: Number(tong), currency: 'VND' }); }
     form.reset(); tinh();
     bao.textContent = 'Shop đã nhận thông tin, sẽ gọi xác nhận cho chị ạ!';
   } catch { bao.textContent = 'Mạng lỗi, chị bấm gửi lại giúp shop nhé.'; }
