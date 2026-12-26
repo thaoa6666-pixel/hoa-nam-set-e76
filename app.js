@@ -75,7 +75,7 @@ dem(); setInterval(dem, 1000);
 
 if (C.pixel_id) {
   !function(f,b,e,v){if(f.fbq)return;const n=f.fbq=function(){n.callMethod?n.callMethod(...arguments):n.queue.push(arguments)};f._fbq=n;n.push=n;n.loaded=true;n.version='2.0';n.queue=[];const t=b.createElement(e);t.async=true;t.src=v;b.head.append(t)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
-  fbq('init', C.pixel_id); fbq('track', 'PageView'); fbq('track', 'ViewContent', { content_name: 'Set E76' });
+  fbq('init', C.pixel_id); if (C.pixel_id_2) fbq('init', C.pixel_id_2); fbq('track', 'PageView'); fbq('track', 'ViewContent', { content_name: 'Set E76' });
 }
 
 form.onsubmit = async e => {

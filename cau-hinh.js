@@ -26,5 +26,6 @@ window.CAU_HINH = {
   dia_chi: "Số nhà 176, tổ 6, Quang Vinh, Thái Nguyên",
   dien_thoai: "0326330866",
   nhan_don_url: "https://script.google.com/macros/s/AKfycbw6XRWST7RAXe7ObccXwPej3fNWuo2RycstkdHxyBn_iIdhjSmEehQNt1wJcV6HJxkl/exec",     // link Google Apps Script (xem nhan-don.gs); điền là trang chạy thật
-  pixel_id: "3327730374283586"          // Facebook Pixel của shop
+  pixel_id: "3327730374283586",         // Facebook Pixel HOA NẤM (tài khoản 1118036757661168)
+  pixel_id_2: "1923283251996738"        // Pixel HOA NẤM DN (Smartt 30700, tài khoản 1906280303877587)
 };
